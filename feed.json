@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T17:21:39Z",
+ "generatedAt": "2026-12-30T12:30:50Z",
  "source": "https://seats.aero",
  "uses": [
   {
@@ -18,10 +18,10 @@
    "flight": "DL586",
    "durationMinutes": 165,
    "seats": 9,
-   "checkedAt": "2026-12-28T22:29:39Z"
+   "checkedAt": "2026-12-28T22:29:50Z"
   },
   {
-   "id": "3Jb5P069W61O3E8V02A6iIzickw",
+   "id": "3LCK25vRESghnRg2ODDzJKKKnSB",
    "program": "delta",
    "origin": "ATL",
    "destination": "MIA",
@@ -30,12 +30,12 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-01-02 20:55",
-   "arrivesAt": "2027-01-02 22:52",
-   "flight": "DL1234",
-   "durationMinutes": 117,
-   "seats": 3,
-   "checkedAt": "2026-12-26T00:41:39Z"
+   "departsAt": "2027-02-09 07:25",
+   "arrivesAt": "2027-02-09 09:31",
+   "flight": "DL2836",
+   "durationMinutes": 126,
+   "seats": 9,
+   "checkedAt": "2026-12-30T05:49:50Z"
   },
   {
    "id": "3L8jfQ2hqjoHNy1LGAVOLratsoI",
@@ -52,10 +52,10 @@
    "flight": "DL895",
    "durationMinutes": 303,
    "seats": 4,
-   "checkedAt": "2026-12-28T05:57:39Z"
+   "checkedAt": "2026-12-28T05:57:50Z"
   },
   {
-   "id": "3A4Utb8RnMjWIY6HFn3DgxQGfKE",
+   "id": "39zdGoJI02R3kJehL6NBaZ3CRmf",
    "program": "delta",
    "origin": "ATL",
    "destination": "LHR",
@@ -64,15 +64,15 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-01-19 22:35",
-   "arrivesAt": "2027-01-20 11:40",
+   "departsAt": "2027-01-17 22:35",
+   "arrivesAt": "2027-01-18 11:40",
    "flight": "DL36",
    "durationMinutes": 485,
    "seats": 9,
-   "checkedAt": "2026-12-29T13:53:39Z"
+   "checkedAt": "2026-12-30T10:08:50Z"
   },
   {
-   "id": "3B1cDUE6DR5SL9ZQT4vKMc8JMHo",
+   "id": "3ABb9K3fPivW7lzbJ1FT2kvHLv5",
    "program": "delta",
    "origin": "ATL",
    "destination": "CDG",
@@ -81,12 +81,12 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-02-04 15:50",
-   "arrivesAt": "2027-02-05 06:10",
+   "departsAt": "2027-01-21 15:45",
+   "arrivesAt": "2027-01-22 06:10",
    "flight": "DL82",
-   "durationMinutes": 500,
-   "seats": 5,
-   "checkedAt": "2026-12-29T08:33:39Z"
+   "durationMinutes": 505,
+   "seats": 2,
+   "checkedAt": "2026-12-30T02:53:50Z"
   },
   {
    "id": "3H1HZ8M0EcqnzG8jnkFEn1AYuET",
@@ -103,10 +103,10 @@
    "flight": "DL74",
    "durationMinutes": 500,
    "seats": 9,
-   "checkedAt": "2026-12-29T08:33:39Z"
+   "checkedAt": "2026-12-29T08:33:50Z"
   },
   {
-   "id": "3AEne3Q9D4W5ZYZFB7VpBWbOhch",
+   "id": "3AEndx5unSsPXQRqzccTlyszm2m",
    "program": "delta",
    "origin": "JFK",
    "destination": "LHR",
@@ -115,12 +115,12 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-01-18 20:00",
-   "arrivesAt": "2027-01-19 08:05",
+   "departsAt": "2027-01-19 20:00",
+   "arrivesAt": "2027-01-20 08:05",
    "flight": "DL1",
    "durationMinutes": 425,
    "seats": 9,
-   "checkedAt": "2026-12-29T16:22:39Z"
+   "checkedAt": "2026-12-30T10:31:50Z"
   },
   {
    "id": "3IILthIxN1mQDs6KzhV07n21l1N",
@@ -136,11 +136,11 @@
    "arrivesAt": "2026-12-30 12:18",
    "flight": "DL1788",
    "durationMinutes": 378,
-   "seats": 7,
-   "checkedAt": "2026-12-29T13:56:39Z"
+   "seats": 2,
+   "checkedAt": "2026-12-30T09:44:50Z"
   },
   {
-   "id": "3L8akpTlzcHkstnl2DBv3NP6yP0",
+   "id": "3C9dmkNze8fHZCf7aDJionSE0o5",
    "program": "delta",
    "origin": "JFK",
    "destination": "SJU",
@@ -149,15 +149,15 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-02-08 19:55",
-   "arrivesAt": "2027-02-09 00:58",
-   "flight": "DL1859",
-   "durationMinutes": 243,
+   "departsAt": "2027-02-22 12:00",
+   "arrivesAt": "2027-02-22 16:50",
+   "flight": "DL1961",
+   "durationMinutes": 230,
    "seats": 9,
-   "checkedAt": "2026-12-29T16:26:39Z"
+   "checkedAt": "2026-12-29T16:25:50Z"
   },
   {
-   "id": "3H09DEav1wPDTN09wW5g8C14BBA",
+   "id": "3H2V0up2fszp1OvQRU75X6lozln",
    "program": "delta",
    "origin": "JFK",
    "destination": "CDG",
@@ -166,29 +166,29 @@
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-01-24 19:00",
-   "arrivesAt": "2027-01-25 08:30",
+   "departsAt": "2027-02-03 19:00",
+   "arrivesAt": "2027-02-04 08:30",
    "flight": "DL262",
    "durationMinutes": 450,
    "seats": 9,
-   "checkedAt": "2026-12-29T14:33:39Z"
+   "checkedAt": "2026-12-30T12:20:50Z"
   },
   {
-   "id": "3IKwhU0rtlU8bHAMGLEWOch26sK",
+   "id": "3LAerd7xOXgXBIJhEvleQg3fXBb",
    "program": "delta",
    "origin": "LAX",
    "destination": "HNL",
    "cabin": "economy",
-   "miles": 19300,
+   "miles": 18200,
    "taxes": 5.6,
    "taxCurrency": "USD",
    "taxesUSD": 5.6,
-   "departsAt": "2027-01-01 17:15",
-   "arrivesAt": "2027-01-01 21:09",
+   "departsAt": "2027-01-06 17:12",
+   "arrivesAt": "2027-01-06 21:13",
    "flight": "DL443",
-   "durationMinutes": 354,
-   "seats": 4,
-   "checkedAt": "2026-12-29T16:34:39Z"
+   "durationMinutes": 361,
+   "seats": 9,
+   "checkedAt": "2026-12-30T00:54:50Z"
   },
   {
    "id": "3Gza30vqf5h7WTVxOoLrOqlSYgX",
@@ -205,24 +205,24 @@
    "flight": "DL7",
    "durationMinutes": 710,
    "seats": 9,
-   "checkedAt": "2026-12-29T15:17:39Z"
+   "checkedAt": "2026-12-30T11:40:50Z"
   },
   {
-   "id": "3H00eR1AMsY1jmkm7vRfo3mmX4e",
+   "id": "3Gzjj8TCm9SaneVlY0dcr3Qoi2T",
    "program": "delta",
    "origin": "LAX",
    "destination": "SYD",
    "cabin": "business",
    "miles": 385900,
-   "taxes": 34.5,
+   "taxes": 34.4,
    "taxCurrency": "USD",
-   "taxesUSD": 34.5,
-   "departsAt": "2026-12-29 22:10",
-   "arrivesAt": "2026-12-31 08:30",
+   "taxesUSD": 34.4,
+   "departsAt": "2026-12-30 22:10",
+   "arrivesAt": "2027-01-01 08:30",
    "flight": "DL41",
    "durationMinutes": 920,
-   "seats": 1,
-   "checkedAt": "2026-12-29T04:47:39Z"
+   "seats": 2,
+   "checkedAt": "2026-12-30T11:23:50Z"
   },
   {
    "id": "3H3vgf45u7pjN0BOxUGF2WUPTfm",
@@ -230,7 +230,7 @@
    "origin": "LHR",
    "destination": "JFK",
    "cabin": "economy",
-   "miles": 83300,
+   "miles": 83500,
    "taxes": 174.08,
    "taxCurrency": "GBP",
    "taxesUSD": 226.3,
@@ -239,7 +239,7 @@
    "flight": "DL2",
    "durationMinutes": 500,
    "seats": 9,
-   "checkedAt": "2026-12-29T16:34:39Z"
+   "checkedAt": "2026-12-30T11:42:50Z"
   },
   {
    "id": "3GzeRiDDQt9C8lpJkxQDRyYa0tL",
@@ -256,10 +256,10 @@
    "flight": "DL263",
    "durationMinutes": 520,
    "seats": 9,
-   "checkedAt": "2026-12-29T14:43:39Z"
+   "checkedAt": "2026-12-29T14:42:50Z"
   },
   {
-   "id": "3JuRJ45mhe15bowzEs4NCIbRVwr",
+   "id": "3JuRJCNrt2m2Ig2ETu4Ah1lm2mp",
    "program": "delta",
    "origin": "CDG",
    "destination": "DXB",
@@ -268,15 +268,15 @@
    "taxes": 248.12,
    "taxCurrency": "EUR",
    "taxesUSD": 272.93,
-   "departsAt": "2027-02-10 23:10",
-   "arrivesAt": "2027-02-11 09:00",
+   "departsAt": "2027-02-08 23:10",
+   "arrivesAt": "2027-02-09 09:00",
    "flight": "AF658",
    "durationMinutes": 410,
    "seats": 9,
-   "checkedAt": "2026-12-27T20:23:39Z"
+   "checkedAt": "2026-12-30T06:43:50Z"
   },
   {
-   "id": "3Bu97VDFarlDaMhrN4U7ohx1Wv6",
+   "id": "3Bu9CFyCYcSulntz8EDSZIHCxwV",
    "program": "delta",
    "origin": "AMS",
    "destination": "ATL",
@@ -285,12 +285,12 @@
    "taxes": 128.66,
    "taxCurrency": "EUR",
    "taxesUSD": 141.53,
-   "departsAt": "2027-02-17 11:10",
-   "arrivesAt": "2027-02-17 15:05",
+   "departsAt": "2027-02-16 11:10",
+   "arrivesAt": "2027-02-16 15:05",
    "flight": "DL73",
    "durationMinutes": 595,
    "seats": 9,
-   "checkedAt": "2026-12-28T11:51:39Z"
+   "checkedAt": "2026-12-28T11:51:50Z"
   },
   {
    "id": "3Gzi2D7M5aocYYmc46MgHFR7bww",
@@ -307,7 +307,7 @@
    "flight": "DL198",
    "durationMinutes": 406,
    "seats": 9,
-   "checkedAt": "2026-12-29T08:13:39Z"
+   "checkedAt": "2026-12-30T11:34:50Z"
   },
   {
    "id": "3BfJrMHq2gJy3OroxsbCnbmBpXR",
@@ -324,7 +324,7 @@
    "flight": "EK005",
    "durationMinutes": 475,
    "seats": 9,
-   "checkedAt": "2026-12-28T06:50:39Z"
+   "checkedAt": "2026-12-28T06:50:50Z"
   },
   {
    "id": "3Dgl07bh2JlbTt04ZTepCRmk7Vx",
@@ -341,10 +341,10 @@
    "flight": "EK031",
    "durationMinutes": 480,
    "seats": 1,
-   "checkedAt": "2026-12-29T14:55:39Z"
+   "checkedAt": "2026-12-29T14:54:50Z"
   },
   {
-   "id": "3GxOpHTA6UEhAfVYRnIkK7He12u",
+   "id": "3F9W9QThIOx22H3ThayDpM9SDB1",
    "program": "emirates",
    "origin": "DXB",
    "destination": "CDG",
@@ -353,12 +353,12 @@
    "taxes": 425.0,
    "taxCurrency": "AED",
    "taxesUSD": 115.73,
-   "departsAt": "2027-01-12 07:50",
-   "arrivesAt": "2027-01-12 12:25",
-   "flight": "EK073",
-   "durationMinutes": 455,
-   "seats": 3,
-   "checkedAt": "2026-12-29T10:11:39Z"
+   "departsAt": "2027-02-15 03:20",
+   "arrivesAt": "2027-02-15 08:00",
+   "flight": "EK071",
+   "durationMinutes": 460,
+   "seats": 9,
+   "checkedAt": "2026-12-30T06:49:50Z"
   },
   {
    "id": "3GIRFL39f4JR7RLS02lsCdqIgPh",
@@ -375,10 +375,10 @@
    "flight": "EK203",
    "durationMinutes": 880,
    "seats": 9,
-   "checkedAt": "2026-12-29T09:35:39Z"
+   "checkedAt": "2026-12-29T09:35:50Z"
   },
   {
-   "id": "3GIRFKFrULVwwF41RySqeiGfZfc",
+   "id": "3GirwRbTnbkM50vMwK5oRMVfsou",
    "program": "emirates",
    "origin": "DXB",
    "destination": "JFK",
@@ -387,12 +387,12 @@
    "taxes": 3265.0,
    "taxCurrency": "AED",
    "taxesUSD": 889.06,
-   "departsAt": "2027-02-10 02:35",
-   "arrivesAt": "2027-02-10 08:15",
+   "departsAt": "2027-02-26 02:35",
+   "arrivesAt": "2027-02-26 08:15",
    "flight": "EK203",
    "durationMinutes": 880,
    "seats": 7,
-   "checkedAt": "2026-12-29T09:35:39Z"
+   "checkedAt": "2026-12-29T09:36:50Z"
   },
   {
    "id": "3EKxywX6NegfT86imP4ZsmNbFJF",
@@ -409,10 +409,10 @@
    "flight": "EK314",
    "durationMinutes": 450,
    "seats": 9,
-   "checkedAt": "2026-12-28T11:41:39Z"
+   "checkedAt": "2026-12-29T19:29:50Z"
   },
   {
-   "id": "3INYZYYSEyDrEa9NncB0c5cmhKH",
+   "id": "3INTYRVxuntLVQGeFKAaEpIQjhe",
    "program": "emirates",
    "origin": "DXB",
    "destination": "BKK",
@@ -421,12 +421,12 @@
    "taxes": 505.0,
    "taxCurrency": "AED",
    "taxesUSD": 137.51,
-   "departsAt": "2027-02-25 09:30",
-   "arrivesAt": "2027-02-25 18:40",
-   "flight": "EK372",
-   "durationMinutes": 370,
-   "seats": 9,
-   "checkedAt": "2026-12-28T17:13:39Z"
+   "departsAt": "2027-02-24 03:50",
+   "arrivesAt": "2027-02-24 12:55",
+   "flight": "EK376",
+   "durationMinutes": 365,
+   "seats": 8,
+   "checkedAt": "2026-12-30T01:06:50Z"
   },
   {
    "id": "3FmH9fGJ98bjZURScpBcNqZieL7",
@@ -443,10 +443,10 @@
    "flight": "EK652",
    "durationMinutes": 255,
    "seats": 9,
-   "checkedAt": "2026-12-29T14:18:39Z"
+   "checkedAt": "2026-12-29T14:17:50Z"
   },
   {
-   "id": "3O7ky9k7MhAo1Hg36fCzaAC0h7r",
+   "id": "3OBXsIORDcRDdWgrjLt8CaeVWYl",
    "program": "emirates",
    "origin": "DXB",
    "destination": "BOM",
@@ -455,12 +455,12 @@
    "taxes": 345.0,
    "taxCurrency": "AED",
    "taxesUSD": 93.94,
-   "departsAt": "2026-12-29 21:35",
-   "arrivesAt": "2026-12-30 02:15",
-   "flight": "EK500",
+   "departsAt": "2027-01-26 23:35",
+   "arrivesAt": "2027-01-27 04:15",
+   "flight": "FZ445",
    "durationMinutes": 190,
-   "seats": 2,
-   "checkedAt": "2026-12-28T23:57:39Z"
+   "seats": 9,
+   "checkedAt": "2026-12-30T08:09:50Z"
   },
   {
    "id": "3EUtcNtXeX1mFq1WsoxOVq8L3IM",
@@ -477,7 +477,7 @@
    "flight": "EK923",
    "durationMinutes": 255,
    "seats": 9,
-   "checkedAt": "2026-12-29T06:24:39Z"
+   "checkedAt": "2026-12-29T06:24:50Z"
   },
   {
    "id": "38UNavV9Vtv5ARDI1ZGkTWPPv78",
@@ -493,11 +493,11 @@
    "arrivesAt": "2026-12-30 21:55",
    "flight": "EK117",
    "durationMinutes": 310,
-   "seats": 9,
-   "checkedAt": "2026-12-28T20:40:39Z"
+   "seats": 7,
+   "checkedAt": "2026-12-30T04:47:50Z"
   },
   {
-   "id": "3H7vwTNFd9fsG5RMnewmB91wAu0",
+   "id": "3H7zuIyiQVtOpA0m0Jz5n9Hjb3M",
    "program": "emirates",
    "origin": "DXB",
    "destination": "SYD",
@@ -506,15 +506,15 @@
    "taxes": 835.0,
    "taxCurrency": "AED",
    "taxesUSD": 227.37,
-   "departsAt": "2027-02-19 21:45",
-   "arrivesAt": "2027-02-20 18:35",
+   "departsAt": "2027-02-13 21:45",
+   "arrivesAt": "2027-02-14 18:35",
    "flight": "EK416",
    "durationMinutes": 830,
-   "seats": 9,
-   "checkedAt": "2026-12-28T21:08:39Z"
+   "seats": 7,
+   "checkedAt": "2026-12-30T05:10:50Z"
   },
   {
-   "id": "3HqGkYNGZ6Vv51QX4XUgAcQdNtE",
+   "id": "3H9Hx2quIDn3RibPSwxwMJyyLpO",
    "program": "emirates",
    "origin": "JFK",
    "destination": "MXP",
@@ -523,15 +523,15 @@
    "taxes": 123.0,
    "taxCurrency": "USD",
    "taxesUSD": 123.0,
-   "departsAt": "2027-02-19 22:20",
-   "arrivesAt": "2027-02-20 11:55",
+   "departsAt": "2027-01-09 22:20",
+   "arrivesAt": "2027-01-10 11:55",
    "flight": "EK206",
    "durationMinutes": 455,
    "seats": 9,
-   "checkedAt": "2026-12-29T15:42:39Z"
+   "checkedAt": "2026-12-30T03:15:50Z"
   },
   {
-   "id": "3HsHY8mhFiWA5fNUnnNmj94h7z5",
+   "id": "3IPnmZgJyg8yB5rpGhhIZB3Cp6N",
    "program": "emirates",
    "origin": "JFK",
    "destination": "MXP",
@@ -540,12 +540,12 @@
    "taxes": 434.0,
    "taxCurrency": "USD",
    "taxesUSD": 434.0,
-   "departsAt": "2027-01-18 22:20",
-   "arrivesAt": "2027-01-19 11:55",
+   "departsAt": "2027-02-24 22:20",
+   "arrivesAt": "2027-02-25 11:55",
    "flight": "EK206",
    "durationMinutes": 455,
-   "seats": 7,
-   "checkedAt": "2026-12-29T10:57:39Z"
+   "seats": 1,
+   "checkedAt": "2026-12-30T09:15:50Z"
   },
   {
    "id": "3GxNi583bs9h9Ija8hmx065Km4A",
@@ -562,10 +562,10 @@
    "flight": "EK210",
    "durationMinutes": 555,
    "seats": 2,
-   "checkedAt": "2026-12-29T08:25:39Z"
+   "checkedAt": "2026-12-29T08:25:50Z"
   },
   {
-   "id": "3Hz2fqrgjy8VhAz9zGGGPZeavXC",
+   "id": "3Hz0n0uojLfbhlOFkGWON4HEsEZ",
    "program": "emirates",
    "origin": "EWR",
    "destination": "ATH",
@@ -574,15 +574,15 @@
    "taxes": 434.0,
    "taxCurrency": "USD",
    "taxesUSD": 434.0,
-   "departsAt": "2027-01-28 23:45",
-   "arrivesAt": "2027-01-29 16:00",
+   "departsAt": "2027-01-21 23:45",
+   "arrivesAt": "2027-01-22 16:00",
    "flight": "EK210",
    "durationMinutes": 555,
-   "seats": 4,
-   "checkedAt": "2026-12-29T13:38:39Z"
+   "seats": 2,
+   "checkedAt": "2026-12-30T11:30:50Z"
   },
   {
-   "id": "3HuzILjENG0ZM7yd67owFdya3eo",
+   "id": "3I2szOIrpu6L9ebYoSVejrPCuoL",
    "program": "emirates",
    "origin": "JFK",
    "destination": "DXB",
@@ -591,12 +591,12 @@
    "taxes": 203.4,
    "taxCurrency": "USD",
    "taxesUSD": 203.4,
-   "departsAt": "2027-01-19 10:40",
-   "arrivesAt": "2027-01-20 08:10",
+   "departsAt": "2027-02-01 10:40",
+   "arrivesAt": "2027-02-02 08:10",
    "flight": "EK204",
    "durationMinutes": 750,
    "seats": 9,
-   "checkedAt": "2026-12-29T09:43:39Z"
+   "checkedAt": "2026-12-30T05:03:50Z"
   },
   {
    "id": "3EBf0G4NSm2pA0pw12XgqlsKX8C",
@@ -613,7 +613,7 @@
    "flight": "EK030",
    "durationMinutes": 410,
    "seats": 9,
-   "checkedAt": "2026-12-28T06:58:39Z"
+   "checkedAt": "2026-12-28T06:58:50Z"
   },
   {
    "id": "3GdnSuklVF36mU1fsk1BBpN1z44",
@@ -630,24 +630,24 @@
    "flight": "EK030",
    "durationMinutes": 410,
    "seats": 6,
-   "checkedAt": "2026-12-29T08:58:39Z"
+   "checkedAt": "2026-12-29T08:58:50Z"
   },
   {
-   "id": "3IAekWyPKGq5Qvp6EppwxVXRyNJ",
+   "id": "3ERUmrSlUyM0N55H9111KEAHCU3",
    "program": "emirates",
    "origin": "CDG",
    "destination": "DXB",
    "cabin": "economy",
    "miles": 17500,
-   "taxes": 145.75,
+   "taxes": 145.85,
    "taxCurrency": "EUR",
-   "taxesUSD": 160.33,
-   "departsAt": "2027-01-22 14:25",
-   "arrivesAt": "2027-01-23 00:15",
+   "taxesUSD": 160.44,
+   "departsAt": "2027-01-28 14:25",
+   "arrivesAt": "2027-01-29 00:15",
    "flight": "EK074",
    "durationMinutes": 410,
    "seats": 9,
-   "checkedAt": "2026-12-28T22:36:39Z"
+   "checkedAt": "2026-12-30T06:44:50Z"
   },
   {
    "id": "3F0eYqOt92B93aT8hO0vhK9zaQK",
@@ -664,7 +664,7 @@
    "flight": "EK353",
    "durationMinutes": 460,
    "seats": 9,
-   "checkedAt": "2026-12-28T10:55:39Z"
+   "checkedAt": "2026-12-28T10:55:50Z"
   }
  ]
 }
