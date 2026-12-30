@@ -1,0 +1,466 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-30T11:20:39Z",
+ "perks": [
+  {
+   "id": "delta-seat-upgrades",
+   "program": "delta",
+   "category": "upgrade",
+   "name": "Seat upgrades",
+   "summary": "Use miles to move to a better cabin, either while booking or after buying a ticket.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Delta Basic is excluded from upgrades on delta.com, and Mileage Upgrade Awards do not apply on all fares.",
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "quotes": [
+    "Once selected, use miles to upgrade all passengers in your reservation.",
+    "Mileage Upgrade Awards with miles do not apply on all fares."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-seat-selection",
+   "program": "delta",
+   "category": "airport",
+   "name": "Seat selection",
+   "summary": "Pay with miles to pick a Preferred Seat or Exit Row Seat on a Delta flight.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Not for Delta Basic, partner-operated flights, after check-in, or departures from some countries.",
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "quotes": [
+    "you will see an option to 'Select Seats' for money or miles",
+    "want to select a Preferred Seat or Exit Row Seat on a Delta flight"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-ticket-fees",
+   "program": "delta",
+   "category": "travel",
+   "name": "Ticket fees",
+   "summary": "Pay change fees, same-day confirmed fees and outside ticket charges with miles.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Handled by Delta Reservations, and mileage redemptions for these are nonrefundable.",
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "quotes": [
+    "SkyMiles Members can use their miles instead of money for even more products and services when calling Delta Reservations",
+    "External ticket charge (applies to all tickets issued in the United States or Canada by someone other than Delta)"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-premium-drinks",
+   "program": "delta",
+   "category": "airport",
+   "name": "Premium drinks",
+   "summary": "Use miles for a premium drink in a Delta Sky Club.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/upgrades-and-more",
+   "quotes": [
+    "Use your miles to treat yourself to a premium drink."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-sky-club-guest-fees",
+   "program": "delta",
+   "category": "airport",
+   "name": "Sky Club guest fees",
+   "summary": "Sky Club members can pay guest fees with miles, starting at 2,500 miles for Grab and Go.",
+   "minMiles": 2500,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Only for Delta Sky Club Members, paid in person at check-in, and nonrefundable.",
+   "openURL": "https://www.delta.com/us/en/delta-sky-club/access",
+   "sourceURL": "https://www.delta.com/us/en/delta-sky-club/access",
+   "quotes": [
+    "Delta Sky Club Members may redeem miles from their SkyMiles account to cover fees for accompanying guests",
+    "For entries to Grab and Go locations, the guest fee is $25 per guest, or 2,500 miles",
+    "the guest fee is $50 per person per visit, or 5,000 miles"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-sky-club-membership",
+   "program": "delta",
+   "category": "airport",
+   "name": "Sky Club membership",
+   "summary": "Medallion Members can use miles to get a Delta Sky Club membership.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Only for Medallion Members.",
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/overview",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/overview",
+   "quotes": [
+    "using miles to upgrade your seat or get a Delta Sky Club® membership as a Medallion® Member."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-checked-bag-fees",
+   "program": "delta",
+   "category": "airport",
+   "name": "Checked bag fees",
+   "summary": "Pay standard checked bag fees with miles instead of cash at check-in.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Only from qualifying US airports; excess and overweight bags cannot be paid with miles.",
+   "openURL": "https://www.delta.com/us/en/baggage/overview",
+   "sourceURL": "https://www.delta.com/us/en/baggage/overview",
+   "quotes": [
+    "pay for standard checked bags fees with miles instead of paying in cash.",
+    "Excess and overweight baggage cannot be purchased with miles."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-pay-with-miles",
+   "program": "delta",
+   "category": "travel",
+   "name": "Pay with Miles",
+   "summary": "Delta Amex card members can take money off a ticket, $50 for every 5,000 miles.",
+   "minMiles": 5000,
+   "stepMiles": 5000,
+   "centsPerMile": 1.0,
+   "limits": "Only for Basic Card Members with a Delta SkyMiles American Express Card, on Delta and Delta Connection flights.",
+   "openURL": "https://www.delta.com/us/en/skymiles/airline-credit-cards/pay-with-miles",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/airline-credit-cards/pay-with-miles",
+   "quotes": [
+    "reduce the cost of a ticket by $50 for 5,000 miles, $100 for 10,000 miles and so on.",
+    "Miles redemptions must be in 5,000 mile increments, with a minimum of 5,000 miles for redemption,"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-delta-vacations-packages",
+   "program": "delta",
+   "category": "travel",
+   "name": "Delta Vacations packages",
+   "summary": "Use miles to pay for some or all of a vacation package with flights, hotels and activities.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Up to 999,999 miles online, and miles are not redeposited if you cancel.",
+   "openURL": "https://www.delta.com/us/en/delta-vacations/skymiles-member-experience/use-miles",
+   "sourceURL": "https://www.delta.com/us/en/delta-vacations/skymiles-member-experience/use-miles",
+   "quotes": [
+    "Use your miles to pay for some or all of your vacation, including flights, hotels, rides, activities and more!",
+    "Use up to 999,999 miles on vacation packages to any Delta Vacations destination when you book online.",
+    "If you cancel your reservation, miles will not be redeposited into your SkyMiles account."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-hotel-stays",
+   "program": "delta",
+   "category": "stay",
+   "name": "Hotel stays",
+   "summary": "Redeem miles to book hotels through Delta Stays.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "You must be logged in, and miles can come from only one SkyMiles account.",
+   "openURL": "https://carsandstays.delta.com/",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/travel-with-miles",
+   "quotes": [
+    "There is no minimum number of miles needed to redeem for a stay",
+    "Miles used may only come from one SkyMiles account."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-car-rentals",
+   "program": "delta",
+   "category": "stay",
+   "name": "Car rentals",
+   "summary": "Use miles toward a car rental booked with Delta.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Cancel at least 24 hours before pick-up to be eligible for a refund.",
+   "openURL": "https://cars.delta.com/en-us/home",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/travel-with-miles",
+   "quotes": [
+    "There is no minimum number of miles needed to redeem for a car rental",
+    "Car rental bookings must be cancelled at least 24 hours prior to car pick-up date and time to be eligible for a refund."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-subscriptions",
+   "program": "delta",
+   "category": "shopping",
+   "name": "Subscriptions",
+   "summary": "Redeem miles for entertainment and news subscriptions, shown from 10,000 miles.",
+   "minMiles": 10000,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Prices shown are holiday discounts and may change.",
+   "openURL": "https://subscriptions.delta.com/",
+   "sourceURL": "https://subscriptions.delta.com/",
+   "quotes": [
+    "Redeem your miles for premium entertainment subscriptions.",
+    "Was 15,000 now from 10,000 Miles",
+    "Plus, enjoy discounted prices this holiday season."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-skymiles-experiences",
+   "program": "delta",
+   "category": "experience",
+   "name": "SkyMiles Experiences",
+   "summary": "Bid or redeem miles for exclusive events and access.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Listings have closing dates and limited availability.",
+   "openURL": "https://www.skymilesexperiences.com/",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/overview",
+   "quotes": [
+    "you can turn your miles into memories when you bid on exclusive access and events from SkyMiles Experiences."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "delta-skywish-donations",
+   "program": "delta",
+   "category": "charity",
+   "name": "SkyWish donations",
+   "summary": "Donate miles through SkyWish to an organization you choose.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Some terms and conditions apply.",
+   "openURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/buy-gift-transfer-donate-miles",
+   "sourceURL": "https://www.delta.com/us/en/skymiles/how-to-use-miles/buy-gift-transfer-donate-miles",
+   "quotes": [
+    "donate your miles through SkyWish to your preferred organization"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-seat-upgrades",
+   "program": "emirates",
+   "category": "upgrade",
+   "name": "Seat upgrades",
+   "summary": "Use miles to upgrade a paid ticket to a higher cabin, from 7,020 miles.",
+   "minMiles": 7020,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Special fares cannot be upgraded, and Saver fares have limited upgrade times.",
+   "openURL": "https://www.emirates.com/us/english/skywards/spend-miles/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Upgrades start from 7,020 Skywards Miles.",
+    "Special fares are not eligible for upgrades."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-cash-miles-fares",
+   "program": "emirates",
+   "category": "travel",
+   "name": "Cash+Miles fares",
+   "summary": "Combine cash and miles to lower the price of an Emirates or flydubai ticket.",
+   "minMiles": 2000,
+   "stepMiles": null,
+   "centsPerMile": 0.8,
+   "limits": "The rate comes from a third-party site, and Cash+Miles cannot be used to upgrade.",
+   "openURL": "https://www.emirates.com/us/english/skywards/cash-plus-miles/",
+   "sourceURL": "https://upgradedpoints.com/travel/airlines/emirates-skywards-loyalty-program/",
+   "quotes": [
+    "You must use a minimum of 2,000 miles on a Cash+Miles ticket, and every 5,000 miles translates to a $40 discount."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-lounge-access",
+   "program": "emirates",
+   "category": "airport",
+   "name": "Lounge access",
+   "summary": "Use Cash+Miles to pay for Emirates lounge access.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.emirates.com/us/english/skywards/cash-plus-miles/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Members can also use Cash+Miles for certain other flight-related products and services, including Emirates lounge access,"
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-bags-and-seat-selection",
+   "program": "emirates",
+   "category": "airport",
+   "name": "Bags and seat selection",
+   "summary": "Use Cash+Miles for excess baggage and paid seat selection on Emirates and flydubai.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.emirates.com/us/english/skywards/cash-plus-miles/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Members can also use Cash+Miles for certain other flight-related products and services, including Emirates lounge access,",
+    "excess baggage on Emirates and flydubai, paid seat selection on Emirates and flydubai, and meals and insurance on flydubai."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-flydubai-meals-and-insurance",
+   "program": "emirates",
+   "category": "airport",
+   "name": "flydubai meals and insurance",
+   "summary": "Use Cash+Miles for meals and insurance on flydubai.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Only on flydubai.",
+   "openURL": "https://www.emirates.com/us/english/skywards/cash-plus-miles/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Members can also use Cash+Miles for certain other flight-related products and services, including Emirates lounge access,",
+    "excess baggage on Emirates and flydubai, paid seat selection on Emirates and flydubai, and meals and insurance on flydubai."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-emirates-holidays",
+   "program": "emirates",
+   "category": "travel",
+   "name": "Emirates Holidays",
+   "summary": "Put miles toward an Emirates Holidays booking.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.emirates.com/us/english/skywards/partners/emirates-holidays/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Skywards Miles can also be used towards Emirates Holidays, while members can earn more Miles through hotel stays."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-train-tickets",
+   "program": "emirates",
+   "category": "travel",
+   "name": "Train tickets",
+   "summary": "Use miles for train tickets in Europe.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.emirates.com/us/english/skywards/spend-miles/",
+   "sourceURL": "https://gulfnews.com/business/aviation/emirates-skywards-miles-7-ways-to-spend-your-points-beyond-flights-1.500641012",
+   "quotes": [
+    "Skywards Miles can also be used beyond air travel, including train tickets in Europe."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-hotel-stays",
+   "program": "emirates",
+   "category": "stay",
+   "name": "Hotel stays",
+   "summary": "Redeem miles for hotel stays, from 5,000 miles.",
+   "minMiles": 5000,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.emirates.com/us/english/skywards/partners/emirates-skywards-hotels/",
+   "sourceURL": "https://blog.wego.com/emirates-airlines-loyalty-program/",
+   "quotes": [
+    "Miles can also be redeemed for hotel stays from 5,000 Miles upward."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-skywards-exclusives-events",
+   "program": "emirates",
+   "category": "experience",
+   "name": "Skywards Exclusives events",
+   "summary": "Spend miles or bid in auctions for event tickets and exclusive invitations.",
+   "minMiles": null,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Skywards Exclusives Programme Rules apply.",
+   "openURL": "https://exclusives.skywards.com/us/english/",
+   "sourceURL": "https://exclusives.skywards.com/us/english/",
+   "quotes": [
+    "Spend your Miles or join the auction for special event tickets, exclusive invitations and more."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-emirates-official-store",
+   "program": "emirates",
+   "category": "shopping",
+   "name": "Emirates Official Store",
+   "summary": "Pay for eligible items online with miles, or with a mix of miles and card.",
+   "minMiles": 2000,
+   "stepMiles": null,
+   "centsPerMile": 0.5,
+   "limits": "Online store and eligible items only; VAT and shipping are paid by card.",
+   "openURL": "https://www.emirates.store/",
+   "sourceURL": "https://www.emirates.store/faq",
+   "quotes": [
+    "you can choose how many Miles you want to put towards your shopping, starting from 2,000 Miles.",
+    "2,000 Miles, which is the equivalent of USD 10.",
+    "VAT and shipping are always paid separately by card."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-gift-cards",
+   "program": "emirates",
+   "category": "shopping",
+   "name": "Gift cards",
+   "summary": "Redeem miles for gift cards, from 2,000 miles.",
+   "minMiles": 2000,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": null,
+   "openURL": "https://www.skywardsmilesmall.com/spend/US/en",
+   "sourceURL": "https://blog.wego.com/emirates-airlines-loyalty-program/",
+   "quotes": [
+    "Miles can also be redeemed for gift cards from 2,000 Miles upward."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  },
+  {
+   "id": "emirates-dubai-duty-free",
+   "program": "emirates",
+   "category": "shopping",
+   "name": "Dubai Duty Free",
+   "summary": "Redeem 4,500 miles for AED 75 to spend at Dubai Duty Free.",
+   "minMiles": 4500,
+   "stepMiles": null,
+   "centsPerMile": null,
+   "limits": "Only at participating counters.",
+   "openURL": "https://www.dubaidutyfree.com/shopwithemirateskywards",
+   "sourceURL": "https://blog.wego.com/emirates-airlines-loyalty-program/",
+   "quotes": [
+    "Dubai Duty Free: redeem 4,500 Miles for AED 75 at participating counters."
+   ],
+   "checkedAt": "2026-12-30T11:20:39Z"
+  }
+ ]
+}
